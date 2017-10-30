@@ -14,7 +14,9 @@ On your first read of the coding standards, it is suggested to get the overall f
 # What Does This Not Do?
 
 A coding standard does not cover code design, only layout and formatting.
+
 For code design, you should read up on best practices, and generally follow the project's conventions.
+
 That being said, your code should prioritise the following:
 * Simplicity
 * Usability
