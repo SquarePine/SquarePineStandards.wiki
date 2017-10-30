@@ -4,14 +4,14 @@ The coding standard is C/C++ biased, but is written in the hopes being generalis
 
 Because of the time wasted following (and being confused by and/or clashing between) multiple standards, this coding standard is made to apply as consistently as possible to a variety of languages. The idea is that following similarities takes much less thought, enabling you to produce code with fewer distractions.
 
-## Tip: Getting Started
+### Tip: Getting Started
 
 On your first read of the coding standards, it is suggested to get the overall feel of the style by going through the following sections firstly, in the order listed.
 * General Whitespace
 * Language
 * Documentation
 
-# What Does This Not Do?
+## What Does This Not Do?
 
 A coding standard does not cover code design, only layout and formatting.
 
@@ -26,7 +26,7 @@ That being said, your code should prioritise the following:
 
 Note that efficiency is explicitly not part of the list. Only make changes for efficiency after measuring the performance with [A/B Testing](https://en.wikipedia.org/wiki/A/B_testing) (prove it!), and be sure the changes do not sacrifice anything from the list above.
 
-# Some Best Practices
+## Some Best Practices
 
 Outside of the scope of this coding standard are some concepts better described by external sources.
 * [Dogfooding](https://en.wikipedia.org/wiki/Eating_your_own_dog_food)
@@ -34,7 +34,7 @@ Outside of the scope of this coding standard are some concepts better described 
 * [Proudly Found Elsewhere](https://hbswk.hbs.edu/archive/5258.html)
   * Opposite of [Not Invented Here](https://www.webopedia.com/TERM/N/not_invented_here_syndrome.html)
 
-# Influences
+## Influences
 
 * [JUCE Coding Standards](https://www.juce.com/learn/coding-standards)
 * [ISO CPP Core Guidelines](https://github.com/isocpp/CppCoreGuidelines)
