@@ -7,9 +7,9 @@ Because of the time wasted following (and being confused by and/or clashing betw
 ### Tip: Getting Started
 
 On your first read of the coding standards, it is suggested to get the overall feel of the style by going through the following sections firstly, in the order listed.
-* General Whitespace
-* Language
-* Documentation
+* [General Whitespace](https://github.com/SquarePine/SquarePineCodingStandards/wiki/General-Whitespace)
+* [Language](https://github.com/SquarePine/SquarePineCodingStandards/wiki/Language)
+* [Documentation](https://github.com/SquarePine/SquarePineCodingStandards/wiki/Documentation)
 
 ## What Does This Not Do?
 
