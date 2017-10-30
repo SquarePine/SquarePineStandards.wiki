@@ -77,8 +77,11 @@ Only specify the destructor if:
 ## Copyability
 
 Always disallow copyability, unless the class design is entirely POD - which is more rare than you think.
+
 If the design is not going to account for copyability or is going to disallow it, place the copy constructor and operator= (and move editions where applicable) at the bottom most part of the private section of a class or struct. Be sure to not fill in these methods - not even for private uses (that would be a confusing design)!
-If you can, mark the functions with = delete. JUCE's JUCE_DECLARE_NON_COPYABLE and JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR do this for you already using JUCE_DELETED_FUNCTION.
+
+If you can, mark the functions with [`= delete`](http://en.cppreference.com/w/cpp/language/function%23Deleted_functions). JUCE's [`JUCE_DECLARE_NON_COPYABLE`](https://www.juce.com/doc/group__juce__core-system#ga6ab7a603bf4435c7cb286b1744366eb2) and [`JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR`](https://www.juce.com/doc/group__juce__core-system#ga851b02724a8158a7f746c66b5758b3dd) do this for you already using [`JUCE_DELETED_FUNCTION`](https://www.juce.com/doc/group__juce__core-system#ga1bd79588ea529f27e89c255c0ebd7be3).
+
 If copyability is an expected behaviour, then manually fill in all of the copying methods: copy constructor and operator= (and move editions where applicable). Doing all of them guarantees consistent logic, avoiding default generated code from a potentially poor compiler. It's a bit more effort on your end, but at least you're ready to fix it - and static analysers are available to help prevent mistakes!
 
 For more information, see the Rule of three/Rule of five.
