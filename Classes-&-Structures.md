@@ -136,5 +136,5 @@ Whatever you do, don't hurt your designs by creating a base-class to designate c
 #### Bad
 * [boost::noncopyable](http://www.boost.org/doc/libs/master/libs/core/doc/html/core/noncopyable.html)
 
-## Don't Use the this Pointer
+## Don't Use the `this` Pointer
 This is only for the rare cases where you're passing the class instance down into other classes and functions.
