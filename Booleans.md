@@ -1,4 +1,4 @@
-# Naming Conventions
+## Naming Conventions
 
 Function names for bool are to start with a third-person indicative of the word be:
 
@@ -33,7 +33,7 @@ private:
 };
 ```
 
-# General Comparisons
+## General Comparisons
 
 Don't compare directly to true or false as this is implicit knowledge.
 
