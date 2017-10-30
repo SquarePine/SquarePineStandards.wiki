@@ -44,7 +44,7 @@ enum MyEnumeration
     valueA,
     valueB
 };
- 
+
 class Foo
 {
 public:
