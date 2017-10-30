@@ -47,10 +47,10 @@ static int getBestFoo()
         ++foo;
         return foo;
     }
- 
+
     return -1;
 }
- 
+
 static const char* daysOfTheWeek[] =
 {
     NEEDS_TRANS ("Sunday"),
@@ -83,7 +83,7 @@ void foo (int firstX, int firstY,
 {
     //Do stuff with these parameters
 }
- 
+
 void bar (ComplexType& a,
           OtherType& b,
           Something& c)
