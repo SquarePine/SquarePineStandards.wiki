@@ -13,6 +13,7 @@ if (x == 0)
 //...not this.
 if (0 == x)
     //[...]
+```
 
 ```c++
 //This is highly likely to throw warnings if you're using a modern compiler:
