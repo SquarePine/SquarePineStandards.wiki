@@ -50,7 +50,9 @@ static int getBestFoo()
 
     return -1;
 }
+```
 
+```c++
 static const char* daysOfTheWeek[] =
 {
     NEEDS_TRANS ("Sunday"),
@@ -58,6 +60,13 @@ static const char* daysOfTheWeek[] =
     NEEDS_TRANS ("Tuesday")
     //[...]
 };
+```
+
+```c++
+do
+{
+}
+while (someCondition);
 ```
 
 ## Functions and Methods
