@@ -6,7 +6,7 @@ The coding standard is C/C++ biased, but is written in the hopes being generalis
 
 Because of the time wasted following (and being confused by and/or clashing between) multiple standards, this coding standard is made to apply as consistently as possible to a variety of languages. The idea is that following similarities takes much less thought, enabling you to produce code with fewer distractions.
 
-# What does this not do?
+# What Does This Not Do?
 
 A coding standard does not cover code design, only layout and formatting.
 For code design, you should read up on best practices, and generally follow the project's conventions.
