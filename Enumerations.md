@@ -20,7 +20,7 @@ static const int valueD = 0xF0;
 ```
 
 ```c++
-/** This is the worst thing you can do because you're throwing away type safety: */
+//This is the worst thing you can do because you're throwing away type safety:
 #define valueA 0x0A
 #define valueB 0x0B
 #define valueC 0xFF
