@@ -19,7 +19,7 @@ Use two asterisks to delineate the beginning of a class, function, method or var
 * Do not use a symbol to represent the beginning of a new line!
 * Do not add header documentation
   * Projucer adds this at the top of any code file it generates, which is inconsistent with app's code, and module style.
-* Use the @ symbol for commands.
+* Use the `@` symbol for commands.
 
 ```c++
 /** Does stuff and things.
@@ -56,20 +56,20 @@ void foo();
 ```
 
 Do not specify the following commands, unless there's something legal telling you otherwise (use your best judgement!):
-* @author
-* @version
-* @date
-* @pre
-* @copyright
+* `@author`
+* `@version`
+* `@date`
+* `@pre`
+* `@copyright`
 
 Only use these commands in your code:
-* @internal
+* `@internal`
   * Only when overriding a method.
-* @code and @endcode to show examples.
-* @param to describe parameters.
-* @param[in] to describe inputted parameters.
-* @param[out] to describe outputted parameters.
-* @return or @returns to describe the purpose behind the returned value or object.
+* `@code` and `@endcode` to show examples.
+* `@param` to describe parameters.
+* `@param[in]` to describe inputted parameters.
+* `@param[out]` to describe outputted parameters.
+* `@return` or `@returns` to describe the purpose behind the returned value or object.
 * @see
   * To point to other pieces code, like methods or variables.
   * To point to web URLs.
