@@ -23,10 +23,10 @@ To allow for this standard's particular formatting and placement styles, and enf
 Configure all of your systems to use CRLF. This is to be absolutely sure your code will compile on Windows compilers. Most (if not all) *nix IDEs are compatible with it. Don't forget that git has some settings to help cope with it.
 
 ### Changing Line Endings in Popular IDEs
-* Xcode
-* Visual Studio
-* Eclipse
-* NetBeans
+* [Xcode](http://help.apple.com/xcode/mac/8.0/#/dev8669bf801)
+* [Visual Studio](https://stackoverflow.com/questions/3802406/configure-visual-studio-with-unix-end-of-lines)
+* [Eclipse](https://stackoverflow.com/questions/5003830/automatic-eol-conversion-in-eclipse)
+* [NetBeans](http://plugins.netbeans.org/plugin/46829/change-line-endings-on-save)
 
 ## Column Limitation
 
@@ -36,7 +36,7 @@ If a group of lines are too long, it may indicate a higher-order breakdown; spli
 
 ## Braces
 
-Allman style, where all curly braces are always on a separate line.
+[Allman style](https://en.wikipedia.org/wiki/Indentation_style#Allman_style), where all curly braces are always on a separate line.
 
 ```c++
 static int getBestFoo()
