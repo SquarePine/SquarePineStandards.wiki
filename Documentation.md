@@ -70,7 +70,7 @@ Only use these commands in your code:
 * `@param[in]` to describe inputted parameters.
 * `@param[out]` to describe outputted parameters.
 * `@return` or `@returns` to describe the purpose behind the returned value or object.
-* @see
+* `@see`
   * To point to other pieces code, like methods or variables.
   * To point to web URLs.
 * @bug
