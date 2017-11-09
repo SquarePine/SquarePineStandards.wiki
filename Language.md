@@ -25,7 +25,7 @@ Don't try to conserve amount of code for the sake of file size or length limit -
 
 ### Punch Cards are on the Endangered List
 
-They might have limited space for comments, but we aren't using punch cards so don't worry about it.
+They also have limited space for comments, but we aren't using punch cards so don't worry about it.
 
 ## Encoding
 For all compilers, old and new, comments and code must be written in ASCII. There is no guarantee that a compiler will work fine with just any code page - some even throw warnings! (e.g.: Microsoft Visual Studio C4819).
