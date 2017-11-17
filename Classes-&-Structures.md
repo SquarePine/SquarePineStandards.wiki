@@ -141,5 +141,27 @@ Whatever you do, don't hurt your designs by creating a base-class to designate c
 #### Bad
 * [boost::noncopyable](http://www.boost.org/doc/libs/master/libs/core/doc/html/core/noncopyable.html)
 
-## Don't Use the `this` Pointer
+## Avoid Using the `this` Pointer
 This is only for the rare cases where you're passing the class instance down into other classes and functions.
+
+The reasoning is to make obvious the segregation between `class`/`struct`/function dependencies.
+
+## Initialisation in a Member List
+
+Use `=` for primitives and `nullptr` associations, and `{ }` for anything else.
+
+```c++
+class Example
+{
+public:
+    Example()
+    {
+    }
+
+private:
+    int bar = 0;
+    std::atomic<bool> foo { false };
+
+    JUCE_DECLARE_NON_COPYABLE (Example)
+};
+```
