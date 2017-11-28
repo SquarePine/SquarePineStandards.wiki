@@ -1,4 +1,4 @@
-## Use Enumerations Over 32-bit Integral Constants & Macros
+## Use Enumerations for Lists of 32-bit Integral Constants
 
 ```c++
 //Do this:
