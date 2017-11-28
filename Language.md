@@ -28,7 +28,7 @@ Don't try to conserve amount of code for the sake of file size or length limit -
 They also have limited space for comments, but we aren't using punch cards so don't worry about it.
 
 ## Encoding
-For all compilers, old and new, comments and code must be written in ASCII. There is no guarantee that a compiler will work fine with just any code page - some even throw warnings! (e.g.: Microsoft Visual Studio C4819).
+For all compilers, old and new, comments and code must be written in ASCII. There is no guarantee that a compiler will work fine with just any code page - some even throw warnings! (e.g.: [Microsoft Visual Studio C4819](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warning-level-1-c4819)).
 
 ### Reasoning
 You definitely don't want to pick up source code and have to port it to an old compiler, only to waste time fixing encoding (how boring!).
