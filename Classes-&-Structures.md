@@ -86,7 +86,7 @@ If you can, mark the functions with [`= delete`](http://en.cppreference.com/w/cp
 
 If copyability is an expected behaviour, then manually fill in all of the copying methods: copy constructor and operator= (and move editions where applicable). Doing all of them guarantees consistent logic, avoiding default generated code from a potentially poor compiler. It's a bit more effort on your end, but at least you're ready to fix it - and static analysers are available to help prevent mistakes!
 
-For more information, see the Rule of three/Rule of five.
+For more information, see the [Rule of Three/Five](https://en.wikipedia.org/wiki/Rule_of_three_(C%2B%2B_programming)).
 
 ```c++
 class IAmCopyable
