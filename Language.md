@@ -39,6 +39,8 @@ Your time is better spent developing features and fixing bugs!
 Variables, functions and enumerator definitions are to be `camelCase`. Aside from macros, all other identifiers are to be formatted in `PascalCase`.
 
 ```c++
+#define MACROS_ARE_ALL_CAPS 1
+
 enum MyEnumeration
 {
     valueA,
