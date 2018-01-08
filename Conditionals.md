@@ -81,10 +81,12 @@ return -1;
 The only time it is valid to assign a variable in a condition is to store a temporary pointer.
 Always assign temporary pointers in the conditional to try and avoid possible null pointer dereferences.
 
+```c++
 if (ComplexClass* instance = getInstance())
     instance->doSomethingImportant();
 else
     logMessage ("Something failed.");
+```
 
 ### Caveat
 
