@@ -49,7 +49,7 @@ void bar();
 
 Do not redundantly specify default commands.
 
-For example, do this to automatically make use of `@brief` and `@details`:
+For example, do this to automatically make use of [`@brief`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdbrief) and [`@details`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmddetails):
 ```c++
 /** Does stuff and things
  
