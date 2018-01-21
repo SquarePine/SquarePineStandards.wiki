@@ -13,7 +13,7 @@ On your first read of the coding standards, it is suggested to get the overall f
 
 ## What Does This Not Do?
 
-A coding standard does not cover code design, only layout and formatting.
+We maintain the philosophy that a coding standard strictly applies to layout and formatting, not covering code design.
 
 For code design, you should read up on best practices, and generally follow the project's conventions.
 
