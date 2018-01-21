@@ -59,22 +59,22 @@ void foo();
 ```
 
 Do not specify the following commands, unless there's something legal telling you otherwise (use your best judgement!):
-* `@author`
-* `@version`
-* `@date`
-* `@pre`
-* `@copyright`
+* [`@author`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdauthor)
+* [`@version`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdversion)
+* [`@date`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmddate)
+* [`@pre`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdpre)
+* [`@copyright`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcopyright)
 
 Only use these commands in your code:
-* `@internal`
+* [`@internal`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdinternal)
   * Only when overriding a method.
-* `@code` and `@endcode` to show examples.
-* `@param` to describe parameters.
-* `@param[in]` to describe inputted parameters.
-* `@param[out]` to describe outputted parameters.
-* `@return` or `@returns` to describe the purpose behind the returned value or object.
-* `@see`
+* [`@code`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdcode) and [`@endcode`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdendcode) to show examples.
+* [`@param`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdparam) to describe parameters.
+* [`@param[in]`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdparam) to describe inputted parameters.
+* [`@param[out]`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdparam) to describe outputted parameters.
+* [`@return`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdreturn) or [`@returns`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdreturns) to describe the purpose behind the returned value or object.
+* [`@see`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdsee)
   * To point to other pieces code, like methods or variables.
   * To point to web URLs.
-* @bug
-* @warning
+* [`@bug`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdbug)
+* [`@warning`](https://www.stack.nl/~dimitri/doxygen/manual/commands.html#cmdwarning)
