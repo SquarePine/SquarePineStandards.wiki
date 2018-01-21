@@ -1,6 +1,6 @@
 ## Naming Conventions
 
-Function names for `bool` are to start with a third-person indicative of the word be:
+Function names for `bool` are to start with a third-person indicative of the word _be_:
 
 ```c++
 class Foo
