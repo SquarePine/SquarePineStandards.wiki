@@ -1,3 +1,5 @@
+Though your code should be relatively self-documenting, at least document all of your complex functions. Jumping into a well documented application codebase and library is helpful and appreciated, especially when the flow isn't obvious!
+
 ## System
 
 Use [Doxygen](https://www.stack.nl/~dimitri/doxygen/manual/commands.html) for header documentation.
