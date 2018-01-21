@@ -6,8 +6,6 @@ If your junior software developer friend can't make sense of your high-level cod
 * https://blog.codinghorror.com/code-smells/
 * http://mikamantyla.eu/BadCodeSmellsTaxonomy.html
 
-Though your code should be relatively self-documenting, at least document all of your complex functions. Jumping into a well documented application codebase and library is helpful and appreciated, especially when the flow isn't obvious!
-
 ## Declarations
 
 Class/structure declarations are done on one line, with the body starting on the next line.
