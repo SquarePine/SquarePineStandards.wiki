@@ -31,7 +31,8 @@ static const int valueD = 0xF0;
 
 ### Reasoning
 
-* Grouping misc values together under a single scope, which can be improved by using an `enum class`
-  * Helps ensure no conflicts with other static variables
-* Openness for specifying an underlying integral type, instead of the default 32-bit `int`
-* Avoids hacking via `const_cast`
+* Grouping misc values together under a single scope.
+  * Which can be further improved by using an `enum class`.
+  * Helps ensure no conflicts with other static variables.
+* Openness for specifying an underlying integral type, instead of the default 32-bit `int`.
+* Avoids hacking via `const_cast`.
