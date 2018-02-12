@@ -22,11 +22,19 @@ static const int valueD = 0xF0;
 ```
 
 ```c++
-//This is the worst thing you can do because you're throwing away type safety:
-#define valueA 0x0A
-#define valueB 0x0B
-#define valueC 0xFF
-#define valueD 0xF0
+//Not this:
+static const int valueA = 0x0A;
+static const int valueB = 0x0B;
+static const int valueC = 0xFF;
+static const int valueD = 0xF0;
+```
+
+```c++
+//Nor this:
+static constexpr int valueA = 0x0A;
+static constexpr int valueB = 0x0B;
+static constexpr int valueC = 0xFF;
+static constexpr int valueD = 0xF0;
 ```
 
 ### Reasoning
