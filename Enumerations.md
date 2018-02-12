@@ -35,4 +35,4 @@ static const int valueD = 0xF0;
 * Openness for specifying an underlying integral type, instead of the default 32-bit `int`
 * Avoids hacking via `const_cast`
 * grouping everything under a scope (edited), which can be improved by using an `enum class`
-** Helps ensure no conflicts with other static variables
+  * Helps ensure no conflicts with other static variables
