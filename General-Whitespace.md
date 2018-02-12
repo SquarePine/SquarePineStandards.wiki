@@ -125,3 +125,21 @@ void foo (Type a, OtherType otherA,
     //Do stuff with these parameters
 }
 ```
+
+## Casting
+
+### C-style
+
+Insert 1 space after the cast's `)`:
+
+```c++
+auto result = (double) value;
+```
+
+### C++ style
+
+Follow the parentheses rules as you would with methods/functions and templates:
+
+```c++
+auto result = static_cast<double> (value);
+```
