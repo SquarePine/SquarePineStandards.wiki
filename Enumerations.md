@@ -1,4 +1,6 @@
-## Use Enumerations for Lists of 32-bit Integral Constants
+## Use Enumerations for Lists of Integral Constants
+
+ie:
 
 ```c++
 //Do this:
@@ -26,3 +28,11 @@ static const int valueD = 0xF0;
 #define valueC 0xFF
 #define valueD 0xF0
 ```
+
+### Reasoning
+
+* Grouping misc values together
+* Openness for specifying an underlying integral type, instead of the default 32-bit `int`
+* Avoids hacking via `const_cast`
+* grouping everything under a scope (edited), which can be improved by using an `enum class`
+** Helps ensure no conflicts with other static variables
