@@ -46,3 +46,9 @@ static constexpr int valueD = 0xF0;
 #define valueC 0xFF
 #define valueD 0xF0
 ```
+
+## Use Namespaces to Encapsulate and Group Constants
+
+### Header File Rules
+
+### Implementation File Rules
