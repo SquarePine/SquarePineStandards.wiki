@@ -47,8 +47,79 @@ static constexpr int valueD = 0xF0;
 #define valueD 0xF0
 ```
 
+#### Private Constants
+
+For internal constants, it is suggested to not name the `enum` to avoid the extra typing:
+
+```c++
+class MyClass
+{
+public:
+
+private:
+    enum
+    {
+        constantValue = 100,
+        otherConstantValue = 0xBEEFCAKE
+    };
+};
+```
+#### Public Constants
+
+For public constants, it's better to use `enum` for integrals, or `enum class` if available to improve the type safety.
+
+```c++
+class MyClass
+{
+public:
+    enum class SpecialType
+    {
+        importantTypeName,
+        otherImportantTypeName,
+        fooTypeName,
+        barTypeName
+    };
+};
+```
+
 ## Use Namespaces to Encapsulate and Group Constants
 
 ### Header File Rules
 
+* Specify an identifier/name to the `namespace`.
+* Use the `enum` constants rules for integrals.
+* Use `constexpr` if available and legal syntax, or `const`, for other types.
+
+```c++
+namespace MyGlobalConstants
+{
+    constexpr float foo = 0.0f;
+    constexpr double bar = 100.0;
+
+    enum
+    {
+        car = 100,
+        van = 200,
+        truck = 200
+    };
+}
+```
+
 ### Implementation File Rules
+
+Similarly to the header file rules, except you haven't the need to name the `namespace` or `enum` as the contents are private and tucked away from other files.
+
+```c++
+namespace
+{
+    constexpr float foo = 0.0f;
+    constexpr double bar = 100.0;
+
+    enum
+    {
+        car = 100,
+        van = 200,
+        truck = 200
+    };
+}
+```
