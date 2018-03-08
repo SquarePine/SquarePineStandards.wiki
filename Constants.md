@@ -55,6 +55,7 @@ For internal constants, it is suggested to not name the `enum` to avoid the extr
 class MyClass
 {
 public:
+    MyClass() noexcept { }
 
 private:
     enum
@@ -79,6 +80,8 @@ public:
         fooTypeName,
         barTypeName
     };
+
+    static constexpr float myVar = 0.0f;
 };
 ```
 
