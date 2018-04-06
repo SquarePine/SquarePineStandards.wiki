@@ -1,4 +1,4 @@
-Welcome to the place that describes our coding standard in detail, with the intent of highlighting all macroscopic and microscopic parts of code and text placement.
+Welcome to the place that describes our coding standard in detail, with the intent of highlighting all macroscopic and microscopic components to arrangement and placement of code and text.
 
 The coding standard is C/C++ biased, but is written in the hopes being generalised enough to apply to any C-influenced language (e.g.: Java, Objective-C).
 
