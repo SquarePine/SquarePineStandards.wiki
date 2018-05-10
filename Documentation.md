@@ -20,8 +20,6 @@ Use two asterisks to delineate the beginning of a class, function, method or var
 * Otherwise, if the comment spans multiple lines, the closing `*/` must be on its own line.
 * Use simple newlines for separator lines.
 * Do not use a symbol to represent the beginning of a new line!
-* Do not add header documentation
-  * Projucer adds this at the top of any code file it generates, which is inconsistent with app's code, and module style.
 * Use the `@` symbol for commands.
 
 ```c++
