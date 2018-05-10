@@ -63,7 +63,7 @@ class Foo : public Bar,
      * Move-constructor (if applicable).
      * Destructor.
      * Always specify custom operator after constructors.
-     * Always specify custom methods
+     * Always specify custom methods afterwards.
 
 ## Destructors
 Only specify the destructor if:
