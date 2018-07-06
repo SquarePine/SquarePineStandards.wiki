@@ -116,6 +116,32 @@ if (foo && bar)
 }
 ```
 
+## Multiline Whitespace Rules
+
+Always align the comparison operator at the beginning of the line, and align the operator with the first character of the condition from the previous line:
+
+```c++
+bool checkStates()
+{
+    return someCondition
+           && someOtherCondition;
+}
+```
+
+If the conditions span many lines, align the operators themselves with 1 space before the conditions:
+
+```c++
+bool checkStates()
+{
+    return someCondition
+        && someOtherCondition
+        && exhibitA()
+        && exhibitB()
+        && exhibitC()
+        && exhibitD();
+}
+```
+
 ## Use Early Returns Where Possible
 
 ```c++
