@@ -1,26 +1,22 @@
+## General Idea
+
+Be consistent and predictable. That's it! Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
+
+Make the formatting and placement styles the same across all editors and IDEs.
+
+## Tabs vs Spaces
+
+Use 4 spaces - no tabs.
+
 ## Word Wrapping
 
 Disable this feature in your editor.
 
-### Reasoning
-
-* Aim for predictable text positioning.
-* Formatting is inconsistent when using word wrapping.
-* Dynamic line breaking is distracting while you're typing.
-* You make it difficult for others to read your code if they do not use that feature.
-* Aim to have all of the precious text you spend your valuable time on looking the exact same, no matter where you bring it.
-
-## Tabs vs Spaces
-
-It's simple: no tabs. Instead, use 4 spaces.
-
-### Reasoning
-
-To allow for this standard's particular formatting and placement styles, and enforcing consistency across all text editors and IDEs.
-
 ## Newline/Line Ending
 
-Configure all of your systems to use CRLF. This is to be absolutely sure your code will compile on Windows compilers. Most (if not all) *nix IDEs are compatible with it. Don't forget that git has some settings to help cope with it.
+CRLF.
+
+This is to be absolutely sure your code will compile on Windows compilers. Most (if not all) *nix IDEs are compatible with it. Don't forget that git has some settings to help cope with it.
 
 ### Changing Line Endings in Popular IDEs
 * [Xcode](http://help.apple.com/xcode/mac/8.0/#/dev8669bf801)
@@ -28,11 +24,7 @@ Configure all of your systems to use CRLF. This is to be absolutely sure your co
 * [Eclipse](https://stackoverflow.com/questions/5003830/automatic-eol-conversion-in-eclipse)
 * [NetBeans](http://plugins.netbeans.org/plugin/46829/change-line-endings-on-save)
 
-## Column Limitation
 
-There is no limit. Simply prefer keeping code about a half-window's space in an HD resolution view to allow viewing code side-by-side in tabs.
-
-If a group of lines are too long, it may indicate a higher-order breakdown; splitting the code into multiple lines, multiple functions, etc...
 
 ## Braces
 
@@ -68,6 +60,13 @@ do
 }
 while (someCondition);
 ```
+
+
+## Column Limitation
+
+There is no limit. Simply prefer keeping code about a half-window's space in an HD resolution view to allow viewing code side-by-side in tabs.
+
+If a group of lines are too long, it may indicate a higher-order breakdown; splitting the code into multiple lines, multiple functions, etc...
 
 ## Functions and Methods
 
