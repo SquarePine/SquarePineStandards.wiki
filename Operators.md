@@ -103,6 +103,6 @@ if (! someCondition)
 When defining custom operators, the symbol must be attached to the keyword operator, followed by a space before the opening parenthesis.
 
 ```c++
-//As a method of a class or struct:
+// As a method of a class or struct:
 bool operator== (const Type& other) const;
 ```
