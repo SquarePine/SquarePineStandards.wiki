@@ -4,7 +4,7 @@ The coding standard is C/C++ biased, but is written in the hopes being generalis
 
 Because of the time wasted following (and being confused by and/or clashing between) multiple standards, this coding standard is made to apply as consistently as possible to a variety of languages. The idea is that following similarities takes much less thought, enabling you to produce code with fewer distractions.
 
-### Tip: Getting Started
+## Tip: Getting Started
 
 On your first read of the coding standards, it is suggested to get the overall feel of the style by going through the following sections firstly, in the order listed.
 * [General Whitespace](https://github.com/SquarePine/SquarePineCodingStandards/wiki/General-Whitespace)
