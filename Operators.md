@@ -3,11 +3,11 @@
 Consider the `*` and `&` operators as part of the type, and declare types as demonstrated below.
 
 ```c++
-const std::vector<int>& referenceToVector = otherVector;
+const auto& referenceToVector = otherVector;
 ```
 
 ```c++
-const ComplexType* pointerToComplexType = &otherComplexType;
+const auto* pointerToComplexType = &otherComplexType;
 ```
 
 ```c++
@@ -17,8 +17,8 @@ void foo (const Bar& bar);
 Yes - we know that many people would argue that a more correct technically correct layout for such a declaration would be:
 
 ```c++
-SomeObject *myObject = getAPointer();
-SomeObject &myObject = getAReference();
+auto *myPtr = getAPointer();
+auto &myRef = getAReference();
 ```
 
 But we think it makes more sense for the asterisk to stick to the type name, because the pointer-ness is a quality that belongs to the type, not to the variable. The only time that this can lead to any confusion is when you're declaring multiple pointers of the same type in the same statement – which leads on to the next rule.
