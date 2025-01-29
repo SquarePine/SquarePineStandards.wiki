@@ -4,21 +4,21 @@ One of many dated practices. Modern compilers and static analysers (which you sh
 That being said, write in a more English-like structure.
 
 ```c++
-//Do this:
+// Do this:
 if (x == 0)
     //[...]
 ```
 
 ```c++
-//...not this.
+// ...not this.
 if (0 == x)
-    //[...]
+    // [...]
 ```
 
 ```c++
-//This is highly likely to throw warnings if you're using a modern compiler:
+// A modern compiler should catch potential mistakes like this:
 if (x = 0)
-   //[...]
+   // [...]
 ```
 
 ## Formatting Rules
@@ -26,7 +26,7 @@ if (x = 0)
 If a statement's body spans more than one line, wrap all associated statement bodies in curly braces.
 
 ```c++
-//Do this:
+// Do this:
 if (foo == "okay")
 {
     doSomething();
@@ -43,7 +43,7 @@ else
 ```
 
 ```c++
-//...Not this:
+// ...Not this:
 if (foo == "okay")
 {
     doSomething();
@@ -82,7 +82,7 @@ The only time it is valid to assign a variable in a condition is to store a temp
 Always assign temporary pointers in the conditional to try and avoid possible null pointer dereferences.
 
 ```c++
-if (ComplexClass* instance = getInstance())
+if (auto* instance = getInstance())
     instance->doSomethingImportant();
 else
     logMessage ("Something failed.");
