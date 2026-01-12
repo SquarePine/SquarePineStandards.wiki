@@ -1,4 +1,4 @@
-## Use Enumerations for Lists of Integral Constants
+## Use Enumerations for Same-Type Lists of Integral Constants
 
 ### Reasoning
 
@@ -13,7 +13,7 @@
 ie:
 
 ```c++
-//Do this:
+// Do this:
 enum
 {
     valueA = 0x0A,
@@ -24,7 +24,7 @@ enum
 ```
 
 ```c++
-//Not this:
+// Not this:
 static const int valueA = 0x0A;
 static const int valueB = 0x0B;
 static const int valueC = 0xFF;
@@ -32,7 +32,7 @@ static const int valueD = 0xF0;
 ```
 
 ```c++
-//Nor this:
+// Nor this:
 static constexpr int valueA = 0x0A;
 static constexpr int valueB = 0x0B;
 static constexpr int valueC = 0xFF;
@@ -40,7 +40,7 @@ static constexpr int valueD = 0xF0;
 ```
 
 ```c++
-//This is the worst thing you can do:
+// This is the worst thing you can do:
 #define valueA 0x0A
 #define valueB 0x0B
 #define valueC 0xFF
@@ -61,7 +61,7 @@ private:
     enum
     {
         constantValue = 100,
-        otherConstantValue = 0xBEEFCAKE
+        otherConstantValue = 0xbeefcake
     };
 };
 ```
@@ -81,7 +81,7 @@ public:
         barTypeName
     };
 
-    static constexpr float myVar = 0.0f;
+    static inline constexpr float myVar = 0.0f;
 };
 ```
 
