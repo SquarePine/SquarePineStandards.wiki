@@ -96,27 +96,12 @@ For more information, see the [Rule of Three/Five](https://en.wikipedia.org/wiki
 class IAmCopyable
 {
 public:
-    IAmCopyable() :
-        bar (0)
-    {
-    }
-
-    IAmCopyable (const IAmCopyable& other) :
-        bar (other.bar)
-    {
-    }
-
-    IAmCopyable& operator= (const IAmCopyable& other)
-    {
-        if (this != &other)
-            bar = other.bar;
-
-
-        return *this;
-    }
+    IAmCopyable() = default;
+    IAmCopyable (const IAmCopyable& other) = default;
+    IAmCopyable& operator= (const IAmCopyable& other) = default;
 
 private:
-    int bar;
+    int bar = 0;
 };
 ```
 
@@ -124,13 +109,10 @@ private:
 class IAmNotCopyable
 {
 public:
-    IAmNotCopyable() :
-        bar (0)
-    {
-    }
+    IAmNotCopyable() = default;
 
 private:
-    int bar;
+    int bar = 0;
 
     JUCE_DECLARE_NON_COPYABLE (IAmNotCopyable)
 };
@@ -141,19 +123,22 @@ private:
 Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to make your object copyable, and design high-level classes to generate non-copyable objects.
 
 #### Good
+
 * Use the [Factory Pattern](https://en.wikipedia.org/wiki/Factory_method_pattern).
 
 #### Bad
+
 * [boost::noncopyable](http://www.boost.org/doc/libs/master/libs/core/doc/html/core/noncopyable.html)
 
 ## Avoid Using the `this` Pointer
+
 This is only for the rare cases where you're passing the class instance down into other classes and functions.
 
 The reasoning is to make obvious the segregation between `class`/`struct`/function dependencies.
 
-## Initialisation in a Member List
+## Initialisation & Reassociation
 
-Use `=` for primitives and `nullptr` associations, and `{ }` for anything else.
+Use `=` when assigning variables of any kind unless the compiler explicitly requires using `{ }`.
 
 ```c++
 class Example
