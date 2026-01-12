@@ -88,12 +88,49 @@ if (! result)
 applyConfig(*result);
 ```
 
+### Use error enumerations for well-defined failure modes
 
+```c++
+enum class ParseError
+{
+    none,
+    invalidFormat,
+    missingField,
+    outOfRange
+};
 
+ParseError parse (const std::string& text, Data& out);
+```
 
+Usage:
 
+```c++
+bool doImportantStuff (const std::string& text, DataType& dataOut)
+{
+    switch (parse (text, dataOut))
+    {
+        case ParseError::InvalidFormat: return handleInvalidFormat();
+        case ParseError::MissingField:  return handleMissingField();
+        case ParseError::OutOfRange:    return handleOutOfRange();
 
+        case ParseError::None: break;
+        default: jassertfalse; break;
+    }
 
+    return true;
+}
+```
+
+### Use assertions for programmer errors, not runtime errors.
+
+```
+void myFunc (...)
+{
+    jassert (buffer != nullptr);
+    jassert (size > 0);
+
+}
+```
 
 
 
