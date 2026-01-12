@@ -14,7 +14,8 @@ Only use one space after the class and struct specifier.
 ```c++
 struct ComposedObject
 {
-    int x, y;
+    int x = 0,
+        y = 0;
 };
 ```
 
