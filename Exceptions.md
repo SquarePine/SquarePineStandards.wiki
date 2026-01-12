@@ -1,6 +1,6 @@
 ## Don't Use Exceptions, No Exceptions
 
-In no particular order:
+Specifically in C/C++, in no particular order:
 
 * They make code overall really difficult to follow.
 * They're completely unfair to users of your code.
