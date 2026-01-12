@@ -26,10 +26,13 @@ class Thing : public Type
 };
 ```
 
-## New Class/Struct/Tool Files
-Use standard `#ifndef`/`#define`/`#endif` include guards, and not `#pragma once`. Not all compilers support this feature.
+## New C/C++ Code Files
+
+* Use standard `#ifndef`/`#define`/`#endif` include guards.
+* Do not use `#pragma once`.
 
 ## Inherited Class Formatting
+
 * Format your classes' and structures' inherited objects in one column.
 * Sort the inherited objects from broadest to tightest scope.
 * Sort the classes in the scope alphabetically.
@@ -48,7 +51,9 @@ class Foo : public Bar,
 ```
 
 ## Class/Struct Layout Rules
+
 ### Layout
+
 * Unless there is only a need for the default scope which all variables and methods fall under, always specify the scope modifier.
 * But never respecify the same scope modifier.
 * Order the scope modifiers by most open, down to the most closed.
@@ -132,6 +137,7 @@ private:
 ```
 
 ### Warning
+
 Whatever you do, don't hurt your designs by creating a base-class to designate copyability or cloneability! Ask yourself what it means to make your object copyable, and design high-level classes to generate non-copyable objects.
 
 #### Good
