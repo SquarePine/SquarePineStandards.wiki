@@ -3,13 +3,13 @@
 Boolean expressions should:
 
 * communicate intent instantly.
-  * If a reader has to mentally invert or decode a condition, it's too complex.
-* be named positively:
+  * If a reader has to mentally invert or decode a condition, it’s too complex.
+* Use positive, intention‑revealing names.
   * eg: Prefer `isEnabled` over `isNotEnabled`.
-  * Avoid negations:
-    * `disableFeature` should be `enableFeature`.
-* be clearly named and unambiguous.
-  * Avoid names like `flag`, `value`, `state`.
+  * Avoid negated verbs:
+    * `disableFeature` becomes `enableFeature`.
+* be clear and unambiguous.
+  * Avoid vague names like flag, value, or state.
     
 ## Naming Conventions
 
