@@ -31,6 +31,8 @@ Note that efficiency is explicitly not part of the list. Only make changes for e
 Outside of the scope of this coding standard are some concepts better described by external sources.
 * [Dogfooding](https://en.wikipedia.org/wiki/Eating_your_own_dog_food)
 * [KISS](https://en.wikipedia.org/wiki/KISS_principle)
+* [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+* [SOLID](https://www.geeksforgeeks.org/system-design/solid-principle-in-programming-understand-with-real-life-examples/)
 * [Proudly Found Elsewhere](https://hbswk.hbs.edu/archive/5258.html)
   * Opposite of [Not Invented Here](https://www.webopedia.com/TERM/N/not_invented_here_syndrome.html)
 
