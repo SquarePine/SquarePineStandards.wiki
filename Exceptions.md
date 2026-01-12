@@ -19,3 +19,83 @@ This is not a stylistic preference.
 This is a foundational architectural rule.
 
 Exceptions should ideally be disabled, marked unsupported, and generally not permitted under any circumstances (outside of required dealings with external libraries and native code).
+
+## Recommendations
+
+Since exceptions are not permitted, all error handling must be explicit, visible at the call site, and part of the function’s contract. The following patterns are approved and encouraged.
+
+### Use return types that encode success or failure
+
+```c++
+struct Status
+{
+    bool ok = true;
+    std::string message;
+};
+
+Status loadConfig (const juce::File& file); 
+```
+
+...or even better with JUCE, use [`juce::Result`](https://docs.juce.com/master/classjuce_1_1Result.html):
+
+```c++
+juce::Result loadConfig (const juce::File&); 
+```
+
+Usage:
+
+```c++
+if (const auto result = loadConfig (file); status.failed())
+{
+    logError (status.getErrorMessage()); 
+    return;
+} 
+```
+
+### Use `std::optional` when a value may or may not exist
+
+```c++
+std::optional<User> findUser (UserID);
+```
+
+Usage:
+
+```c++
+if (auto user = findUser (id))
+    process (*user);
+else
+    handleMissingUser (id);
+```
+
+### Use `std::expected` (or a similar type) for value-or-error results
+
+```c++
+using LoadResult = std::expected<Config, std::string>;
+
+LoadResult loadConfig(const File& file);
+```
+
+Usage:
+```c++
+auto result = loadConfig(file);
+
+if (! result)
+{
+    logError(result.error());
+    return;
+}
+
+applyConfig(*result);
+```
+
+
+
+
+
+
+
+
+
+
+
+
