@@ -1,26 +1,35 @@
-Though your code should be relatively self-documenting, at least document all of your complex functions. Jumping into a well documented application codebase and library is helpful and appreciated, especially when the flow isn't obvious!
+## Philosophy
+
+Though your code should be relatively self-documenting, at least document all of your complex functions. Jumping into a well documented application codebase and library is helpful and appreciated, especially when the flow is new or simply not obvious!
 
 ## System
 
+### Headers
+
 Use [Doxygen](https://www.stack.nl/~dimitri/doxygen/manual/commands.html) for header documentation.
 
-For implementation documentation, use the basic language comments to explain a complex or non-obvious piece of code.
+### Implementations
+
+For implementation file documentation (eg: in `.cpp` and `.mm` files), use basic comments to explain a complex or non-obvious piece of code.
 
 ## Style
 
-Use two asterisks to delineate the beginning of a class, function, method or variable comment.
+* Use two asterisks to delineate the beginning of a class, function, method or variable comment.
+* Use Javadoc-style.
+  * Use the `@` symbol for commands.
 
 ## Rules
 
 * Only one space must follow the `/**`.
-* The initial sentence must be a summary of the intent, or a well described intent in and of itself.
+* The initial sentence must be a summary of the intent (an implied `@brief`), or a well described intent in and of itself.
 * This summary must be written in normal sentence case and end with a period.
 * The summary must be written on the same line as the `/**`.
 * If the comment is easy to read on one line, put it on one line!
 * Otherwise, if the comment spans multiple lines, the closing `*/` must be on its own line.
 * Use simple newlines for separator lines.
 * Do not use a symbol to represent the beginning of a new line!
-* Use the `@` symbol for commands.
+
+### Examples
 
 ```c++
 /** Does stuff and things.
