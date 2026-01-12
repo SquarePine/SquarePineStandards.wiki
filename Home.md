@@ -6,18 +6,21 @@ To reduce cognitive overhead when working across multiple languages, this coding
 
 ### What Does This Not Do?
 
-We maintain the philosophy that a coding standard strictly applies to layout and formatting, not covering code design.
+We maintain the philosophy that a coding standard strictly avoids discussing or making recommendations towards code design and architecture.
 
-For code design, you should read up on best practices, and generally follow the project's conventions.
+For those topics, you can consider reading up on best practices and generally follow an existing project's conventions.
 
-That being said, your code should prioritise the following:
+That being said, we believe your code should holistically prioritise the following philosophies:
+* Readability
 * Simplicity
 * Usability
 * Maintainability
 * Dependability
 * Cross-platform compatibility
 
-Note that efficiency is explicitly not part of the list. Only make changes for efficiency after measuring the performance with [A/B Testing](https://en.wikipedia.org/wiki/A/B_testing) (prove it!), and be sure the changes do not sacrifice anything from the list above.
+Our hope is that your interpretation of those descriptors towards code design becomes more conscientious over time.
+
+Please note that efficiency is deliberately omitted. Only make changes for efficiency after measuring the performance with [A/B Testing](https://en.wikipedia.org/wiki/A/B_testing) (prove it!), and be sure the changes do not sacrifice anything from the list above.
 
 ### Some Best Practices
 
